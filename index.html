@@ -96,11 +96,19 @@
     overflow:hidden; color:var(--white);
   }
   .hero-bg{
-    position:absolute; top:50%; left:50%;
-    width:120%; height:120%;
-    transform:translate(-50%,-48%);
-    object-fit:cover; object-position:28% 38%;
-    background:linear-gradient(160deg,#1c2b45,#0B1E3F 60%);
+    position:absolute; inset:0;
+    background-color:#0B1E3F;
+    background-image:url('assets/images/hero-skyline.jpg');
+    background-image:image-set(url('assets/images/hero-skyline.webp') type('image/webp'), url('assets/images/hero-skyline.jpg') type('image/jpeg'));
+    background-repeat:no-repeat;
+    background-position:center 35%;
+    background-size:cover;
+  }
+  @media (min-width:721px){
+    .hero-bg{
+      background-size:145% auto;
+      background-position:15% 20%;
+    }
   }
   .hero-overlay{
     position:absolute; inset:0;
@@ -231,10 +239,7 @@
 </header>
 
 <section class="hero" id="home">
-  <picture>
-    <source srcset="assets/images/hero-skyline.webp" type="image/webp">
-    <img class="hero-bg" src="assets/images/hero-skyline.jpg" alt="San Francisco skyline at golden hour, with the Transamerica Pyramid" onerror="this.parentElement.style.display='none'">
-  </picture>
+  <div class="hero-bg" aria-hidden="true"></div>
   <div class="hero-overlay"></div>
   <div class="wrap hero-content">
     <span class="eyebrow">Almaden Group</span>
