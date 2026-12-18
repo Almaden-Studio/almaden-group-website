@@ -166,6 +166,13 @@
   }
   .about-pull b{font-weight:800;}
 
+  /* ---------- BELIEFS ---------- */
+  .beliefs-list{list-style:none; display:grid; grid-template-columns:repeat(4,1fr); gap:28px;}
+  .beliefs-list li{border-top:1px solid var(--quicksilver); padding-top:22px;}
+  .beliefs-list .num{display:block; font-size:12px; letter-spacing:.16em; color:var(--cobalt); font-weight:600; margin-bottom:14px;}
+  .beliefs-list p{font-size:clamp(20px,2vw,24px); font-weight:300; line-height:1.35; color:var(--cobalt-deep);}
+  .section-head .intro{margin-top:18px; font-size:16px; font-weight:300; color:#4b5160; line-height:1.7;}
+
   /* ---------- CONTACT ---------- */
   .contact{
     background:linear-gradient(135deg, var(--cobalt-deep), var(--cobalt) 130%);
@@ -193,6 +200,10 @@
   @media (max-width:860px){
     .work-grid{grid-template-columns:1fr;}
     .about-grid{grid-template-columns:1fr;}
+    .beliefs-list{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:520px){
+    .beliefs-list{grid-template-columns:1fr;}
   }
   @media (max-width:720px){
     nav.links{
@@ -224,6 +235,7 @@
     <nav class="links" id="navLinks">
       <a href="#work">What We Do</a>
       <a href="#about">Our Story</a>
+      <a href="#beliefs">What We Believe</a>
       <a href="#contact">Contact Us</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
@@ -298,6 +310,22 @@
       <p>Today, Almaden Group brings together three complementary capabilities — Trade, Intelligence, and Studio — each designed to create value independently while contributing to a broader platform for building, connecting, and growing businesses across the United States and Latin America.</p>
       <p>The company is privately held and operated by its founding partners and a selected team of collaborators.</p>
     </div>
+  </div>
+</section>
+
+<section class="beliefs" id="beliefs">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What We Believe</span>
+      <h2>Four principles, <b>every company.</b></h2>
+      <p class="intro">Across every Almaden company, four principles guide how we do business.</p>
+    </div>
+    <ol class="beliefs-list">
+      <li class="reveal"><span class="num">01</span><p>Trust is earned in the details.</p></li>
+      <li class="reveal"><span class="num">02</span><p>Every relationship is for the long term.</p></li>
+      <li class="reveal"><span class="num">03</span><p>Opportunity has no borders.</p></li>
+      <li class="reveal"><span class="num">04</span><p>We stay ahead of change.</p></li>
+    </ol>
   </div>
 </section>
 
