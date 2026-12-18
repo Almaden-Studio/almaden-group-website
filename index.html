@@ -167,19 +167,26 @@
   .about-pull b{font-weight:800;}
 
   /* ---------- BELIEFS ---------- */
-  .beliefs-list{list-style:none; display:flex; flex-direction:column; gap:28px; max-width:760px;}
-  .beliefs-list p{font-size:clamp(24px,3vw,34px); font-weight:200; line-height:1.3; color:var(--cobalt-deep);}
+  .beliefs-list{list-style:none; display:flex; flex-direction:column; gap:22px; max-width:760px;}
+  .beliefs-list li{opacity:0; transform:translateX(-28px);
+    transition:opacity .8s var(--ease), transform .8s var(--ease);}
+  .beliefs-list li.in{opacity:1; transform:none;}
+  .beliefs-list li:nth-child(2){transition-delay:.15s;}
+  .beliefs-list li:nth-child(3){transition-delay:.3s;} 
+  .beliefs-list li:nth-child(4){transition-delay:.45s;}
+  .beliefs-list p{font-size:clamp(22px,2.8vw,32px); font-weight:200; line-height:1.3; color:var(--cobalt-deep);}
   .section-head .intro{margin-top:18px; font-size:16px; font-weight:300; color:#4b5160; line-height:1.7;}
 
   /* ---------- CONTACT ---------- */
-  .contact{
+  section.contact{
     background:linear-gradient(135deg, var(--cobalt-deep), var(--cobalt) 130%);
-    color:var(--white); text-align:center;
+    color:var(--white); padding:64px 0;
   }
-  .contact .eyebrow{color:var(--quicksilver);}
-  .contact h2{font-size:clamp(24px,3vw,32px); font-weight:200; margin-bottom:34px;}
+  .contact .wrap{display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;}
+  .contact .eyebrow{color:var(--quicksilver); margin-bottom:10px; display:block;}
+  .contact h2{font-size:clamp(22px,2.4vw,28px); font-weight:200;}
   .contact .email{
-    font-size:clamp(22px,4vw,38px); font-weight:600; display:inline-block; position:relative;
+    font-size:clamp(17px,2vw,22px); font-weight:400; letter-spacing:.02em; display:inline-block; position:relative;
   }
   .contact .email::after{
     content:''; position:absolute; left:0; bottom:-6px; width:100%; height:1px; background:var(--quicksilver);
@@ -210,6 +217,7 @@
     nav.links a{padding:14px 0; border-bottom:1px solid rgba(196,192,180,.12); width:100%;}
     .nav-toggle{display:flex;}
     section{padding:88px 0;}
+    section.contact{padding:52px 0;}
     .hero-content{padding-bottom:70px;}
   }
 </style>
@@ -325,8 +333,10 @@
 
 <section class="contact" id="contact">
   <div class="wrap reveal">
-    <span class="eyebrow">Get in touch</span>
-    <h2>Contact Us</h2>
+    <div>
+      <span class="eyebrow">Get in touch</span>
+      <h2>Contact Us</h2>
+    </div>
     <a class="email" href="mailto:info@almadengroup.com">info@almadengroup.com</a>
   </div>
 </section>
