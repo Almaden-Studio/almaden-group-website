@@ -167,10 +167,8 @@
   .about-pull b{font-weight:800;}
 
   /* ---------- BELIEFS ---------- */
-  .beliefs-list{list-style:none; display:grid; grid-template-columns:repeat(4,1fr); gap:28px;}
-  .beliefs-list li{border-top:1px solid var(--quicksilver); padding-top:22px;}
-  .beliefs-list .num{display:block; font-size:12px; letter-spacing:.16em; color:var(--cobalt); font-weight:600; margin-bottom:14px;}
-  .beliefs-list p{font-size:clamp(20px,2vw,24px); font-weight:300; line-height:1.35; color:var(--cobalt-deep);}
+  .beliefs-list{list-style:none; display:flex; flex-direction:column; gap:28px; max-width:760px;}
+  .beliefs-list p{font-size:clamp(24px,3vw,34px); font-weight:200; line-height:1.3; color:var(--cobalt-deep);}
   .section-head .intro{margin-top:18px; font-size:16px; font-weight:300; color:#4b5160; line-height:1.7;}
 
   /* ---------- CONTACT ---------- */
@@ -200,10 +198,6 @@
   @media (max-width:860px){
     .work-grid{grid-template-columns:1fr;}
     .about-grid{grid-template-columns:1fr;}
-    .beliefs-list{grid-template-columns:1fr 1fr;}
-  }
-  @media (max-width:520px){
-    .beliefs-list{grid-template-columns:1fr;}
   }
   @media (max-width:720px){
     nav.links{
@@ -320,12 +314,12 @@
       <h2>Four principles, <b>every company.</b></h2>
       <p class="intro">Across every Almaden company, four principles guide how we do business.</p>
     </div>
-    <ol class="beliefs-list">
-      <li class="reveal"><span class="num">01</span><p>Trust is earned in the details.</p></li>
-      <li class="reveal"><span class="num">02</span><p>Every relationship is for the long term.</p></li>
-      <li class="reveal"><span class="num">03</span><p>Opportunity has no borders.</p></li>
-      <li class="reveal"><span class="num">04</span><p>We stay ahead of change.</p></li>
-    </ol>
+    <ul class="beliefs-list">
+      <li class="reveal"><p>Trust is earned in the details.</p></li>
+      <li class="reveal"><p>Every relationship is for the long term.</p></li>
+      <li class="reveal"><p>Opportunity has no borders.</p></li>
+      <li class="reveal"><p>We stay ahead of change.</p></li>
+    </ul>
   </div>
 </section>
 
